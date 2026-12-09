@@ -86,3 +86,5 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 )
+
+replace github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.4
