@@ -82,4 +82,4 @@ require (
 	gotest.tools/v3 v3.5.2 // indirect
 )
 
-replace github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.1
+replace github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.2
